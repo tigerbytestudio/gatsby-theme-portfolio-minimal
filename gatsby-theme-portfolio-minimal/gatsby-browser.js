@@ -1,4 +1,5 @@
 require('./src/globalStyles/prism.css');
+require('./src/globalStyles/theme.css');
 
 const Cookies = require('js-cookie');
 

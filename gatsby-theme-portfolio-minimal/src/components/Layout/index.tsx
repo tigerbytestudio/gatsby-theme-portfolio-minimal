@@ -1,7 +1,6 @@
 import '@fontsource/roboto/400.css';
 import '@fontsource/roboto/700.css';
 import '../../globalStyles/global.css';
-import '../../globalStyles/theme.css';
 import React, { useLayoutEffect, useState } from 'react';
 import { Helmet } from 'react-helmet';
 import { useLocation } from '@reach/router';
